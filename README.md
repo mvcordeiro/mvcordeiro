@@ -32,7 +32,3 @@ Busco entender como o design funciona além da dimensão visual: os processos, s
 </tr>
 </table>
 </div>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mvcordeiro&theme=github-compact&hide_border=true&area=true" width="100%" alt="Gráfico de atividade no GitHub"/>
-</div>
