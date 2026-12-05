@@ -6,9 +6,9 @@ Pelotas, RS · Design @ UFPel
 <a href="https://miguelvalinho.com"><img src="https://img.shields.io/badge/PORTFÓLIO-181818?style=for-the-badge" alt="Portfólio"/></a>
 <a href="https://www.linkedin.com/in/miguelvalinho"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
-<img src="https://img.shields.io/badge/Design_Operations-EBEBEB?style=flat-square" alt="Design Operations"/>
-<img src="https://img.shields.io/badge/Systems-EBEBEB?style=flat-square" alt="Systems"/>
-<img src="https://img.shields.io/badge/Project Management-EBEBEB?style=flat-square" alt="Project Management"/>
+<img src="https://img.shields.io/badge/Artificial_Intelligence-EBEBEB?style=flat-square" alt="Artificial Intelligence"/>
+<img src="https://img.shields.io/badge/Systems_Thinking-EBEBEB?style=flat-square" alt="Systems Thinking"/>
+<img src="https://img.shields.io/badge/Design_%26_Technology-EBEBEB?style=flat-square" alt="Design &amp; Technology"/>
 
 </div>
 
@@ -16,7 +16,11 @@ Pelotas, RS · Design @ UFPel
 
 ## Sobre mim
 
-Busco entender como o design funciona além da dimensão visual: os processos, sistemas e relações que tornam o trabalho possível. Tenho buscado aproximar design e tecnologia, explorando maneiras de organizar fluxos de trabalho, estruturar informações, documentar processos e desenvolver ferramentas que facilitem a colaboração com Inteligência Artificial. Atualmente, estudo Design na Universidade Federal de Pelotas (UFPel) e exploro diferentes possibilidades de aplicar esse pensamento à prática profissional.
+Designer em formação pela Universidade Federal de Pelotas (UFPel - 6/8), com dois anos de experiência profissional. Meu foco atualmente está no estudo e na aplicação sistêmica da inteligência artificial e do systems thinking em design de marca, operações e product design.
+
+Minha trajetória profissional passa por diversos contextos, de startups a empresas consolidadas. Na Noticiato, participei de iniciativas de branding, UX, operações e desenvolvimento do modelo de negócios. Na PLENO Empreendimentos, atuei como designer solo, responsável pelo reposicionamento da marca, pelo desenvolvimento do site institucional e por iniciativas de integração da inteligência artificial e reestruturação de processos organizacionais.
+
+Paralelamente, desenvolvo pequenos projetos independentes para melhorar minhas habilidades trabalhando com código e IA, sem esquecer os fundamentos que tornam o design tão relevante nessa atuação tão volátil. Atualmente, busco oportunidades de estágio que acompanhem a reta final da minha graduação, em ambientes que valorizem experimentação, aprendizado e a integração entre design e tecnologia. Tenho disponibilidade para atuação híbrida em Pelotas e possibilidade de mudança para São Paulo ou outras cidades a partir de Q2 2028.
 
 ---
 
