@@ -16,7 +16,7 @@ Pelotas, RS · Design @ UFPel
 
 ## Sobre mim
 
-Designer em formação pela Universidade Federal de Pelotas (UFPel - 6/8), com dois anos de experiência profissional. Meu foco atualmente está no estudo e na aplicação sistêmica da inteligência artificial e do systems thinking em design de marca, operações e product design.
+Designer em formação pela Universidade Federal de Pelotas (UFPel - 6/8), com dois anos de experiência. Desenvolvo produtos e experiências digitais diretamente no código, entregando agilidade e escala. Atualmente busco me especializar em Visual e UI Design.
 
 Minha trajetória profissional passa por diversos contextos, de startups a empresas consolidadas. Na Noticiato, participei de iniciativas de branding, UX, operações e desenvolvimento do modelo de negócios. Na PLENO Empreendimentos, atuei como designer solo, responsável pelo reposicionamento da marca, pelo desenvolvimento do site institucional e por iniciativas de integração da inteligência artificial e reestruturação de processos organizacionais.
 
